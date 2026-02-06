@@ -1,4 +1,4 @@
-// File: C:\Users\admin\Documents\RESTSAURANT FINDER\app\page.tsx
+// File: C:\Users\gilbe\OneDrive\Desktop\askjf\app\page.tsx
 import * as entry from '../../../app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
