@@ -151,7 +151,7 @@ export default function Home() {
         {/* Header / Search */}
         <div className="z-10 bg-gray-50 p-6">
             <h1 className="mb-2 font-['Outfit'] text-3xl font-extrabold tracking-tight text-gray-900">
-                Vibe<span className="text-blue-500">Finder</span>.
+                ask<span className="text-blue-500">JF</span>.
             </h1>
             <p className="mb-6 text-sm font-medium text-gray-500">
                 Discover restaurants by occasion, atmosphere, and hidden potential.

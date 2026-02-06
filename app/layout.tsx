@@ -1,15 +1,15 @@
-import type { Metadata } from 'next';
-import { Outfit } from 'next/font/google';
-import './globals.css';
+import type { Metadata } from "next";
+import { Outfit } from "next/font/google";
+import "./globals.css";
 
 const outfit = Outfit({
-  subsets: ['latin'],
-  display: 'swap',
+  subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: 'VibeFinder',
-  description: 'Global restaurant discovery by vibe.',
+  title: "askJF",
+  description: "Global restaurant discovery by vibe.",
 };
 
 export default function RootLayout({
