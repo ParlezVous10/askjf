@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Flat design defaults */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #f9fafb; /* bg-gray-50 */
+  color: #111827; /* gray-900 */
+}
+
+/* Improve map canvas focus outline */
+.maplibregl-canvas:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
